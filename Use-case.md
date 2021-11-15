@@ -1,1 +1,1 @@
-[[Use case.png]]
+[[https://github.com/daniil-57722/ISRPO_Filippov/blob/main/Use%20case.png|alt=use case]]
