@@ -1,1 +1,1 @@
-![](https://disk.yandex.ru/i/_F7adcG48lbVrg)
+[[Use case.png]]
